@@ -1,0 +1,234 @@
+/* --- Google Fonts Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* --- Global Reset and Font Setup --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; 
+    background-color: #000000; /* Pure black backdrop */
+    color: #FFFFFF;
+    overflow-x: hidden;
+}
+
+/* =========================================================
+   1. The Welcome Screen (Upgraded Cover Page)
+   ========================================================= */
+.hero-section {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    position: relative;
+    
+    background-color: #000000; 
+    background-image: url('1350ea6cbb7ea67ec0012c29aaae5fbc.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Dark gradient mask to make text perfectly legible without losing the hearts */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.85) 100%),
+                radial-gradient(circle, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.9) 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    max-width: 500px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.quote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #E2E8F0; 
+    font-weight: 300;
+    margin-bottom: 20px;
+    /* Smooth dark backing blur so it floats elegantly over the rhinestone hearts */
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 20px 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+.main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    background: linear-gradient(135deg, #FFE3C3 0%, #E2B47E 50%, #B8874C 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+    filter: drop-shadow(0px 4px 12px rgba(0, 0, 0, 0.9));
+    margin-top: 10px;
+}
+
+.scroll-indicator {
+    margin-top: 45px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #A0AEC0;
+}
+
+.arrow {
+    font-size: 1.3rem;
+    margin-top: 8px;
+    animation: bounce 2s infinite;
+    color: #E2B47E; 
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); opacity: 0.3; }
+    50% { transform: translateY(6px); opacity: 1; }
+}
+
+/* =========================================================
+   2. The Main Letter Canvas (Elegant Dark Mode Layout)
+   ========================================================= */
+.letter-container {
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 80px 25px;
+    background-color: #000000;
+}
+
+.letter-content p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    margin-bottom: 2rem;
+    text-align: justify;
+    color: #E2E8F0; 
+    font-weight: 300;
+}
+
+/* --- Specific Text Formatting Additions --- */
+.quote-reply {
+    font-style: italic;
+    color: #718096 !important; 
+    margin-top: -1rem;
+    margin-bottom: 3rem !important;
+    font-size: 0.95rem !important;
+}
+
+.anniversary-note {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-style: italic;
+    text-align: center !important;
+    color: #E2B47E !important; 
+    margin: 4rem 0 !important;
+    font-size: 1.3rem !important;
+    letter-spacing: 0.5px;
+}
+
+/* =========================================================
+   3. Custom Content Blocks (High-Clarity Backdrops)
+   ========================================================= */
+   
+/* Song Lyrics Block Styling */
+.lyrics-block {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    text-align: center;
+    line-height: 2.3;
+    font-size: 1.25rem;
+    margin: 4.5rem 0;
+    padding: 35px 25px;
+    
+    background: rgba(255, 255, 255, 0.05); 
+    border: 1px solid rgba(226, 180, 126, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    
+    color: #FFFFFF;
+}
+
+/* Lao Tzu Box Styling */
+.quote-block {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin: 4.5rem auto;
+    padding: 35px 30px;
+    color: #FFFFFF;
+    
+    background-color: rgba(255, 255, 255, 0.04);
+    border-left: 4px solid #E2B47E; 
+    border-top: 1px solid rgba(255,255,255,0.02);
+    border-right: 1px solid rgba(255,255,255,0.02);
+    border-bottom: 1px solid rgba(255,255,255,0.02);
+    border-radius: 0 16px 16px 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.quote-block cite {
+    font-family: 'Playfair Display', serif;
+    display: block;
+    margin-top: 20px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    font-style: italic;
+    color: #E2B47E;
+    text-align: right;
+    letter-spacing: 0.5px;
+}
+
+/* =========================================================
+   4. Grand Finale Layout (I Love You Section)
+   ========================================================= */
+.closing-statement {
+    text-align: center;
+    margin-top: 7rem;
+    padding-top: 4rem;
+    border-top: 1px dashed rgba(255, 255, 255, 0.08);
+}
+
+.sub-text {
+    font-size: 0.95rem;
+    font-style: italic;
+    color: #718096;
+    margin-bottom: 15px !important;
+    text-align: center !important;
+}
+
+.final-love {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.8rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    background: linear-gradient(135deg, #FFFFFF 30%, #E2B47E 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+    filter: drop-shadow(0 4px 15px rgba(226, 180, 126, 0.15));
+}
